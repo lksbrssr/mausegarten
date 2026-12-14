@@ -1,5 +1,5 @@
 import nodemailer from "nodemailer";
-import { childBirthYearRange, parseGermanDate } from "../../lib/datum";
+import { childBirthYearRange, parseGermanDate, siblingBirthYearRange } from "../../lib/datum";
 
 // Nimmt die Online-Anmeldung entgegen und schickt sie per E-Mail an das
 // Anmelde-Postfach des Vereins. Auf der Website selbst wird nichts gespeichert.
@@ -17,8 +17,6 @@ export const dynamic = "force-dynamic";
 const FIELDS = [
   ["kind_name", "Name des Kindes"],
   ["kind_geb", "Geburtsdatum"],
-  ["geschwister", "Geschwisterkind/er"],
-  ["geschwister_geb", "Geburtsdatum Geschwister"],
   ["eltern1", "Name Elternteil 1"],
   ["eltern2", "Name Elternteil 2"],
   ["adresse", "Straße / Hausnummer / PLZ"],
@@ -33,6 +31,7 @@ const FIELDS = [
 const REQUIRED = ["kind_name", "kind_geb", "eltern1", "email"];
 
 const MAX_LEN = { anmerkungen: 3000 };
+const MAX_SIBLINGS = 6;
 const DEFAULT_MAX = 300;
 const MIN_FILL_MS = 3000; // schneller ausgefüllt = sehr wahrscheinlich ein Bot
 
@@ -76,6 +75,23 @@ export async function POST(request) {
     else missing.push("kind_geb");
   }
   if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) missing.push("email");
+
+  // Geschwisterkinder: Liste aus { name, geb }. Leere Zeilen werden
+  // übersprungen, die Nummer bleibt die der Zeile im Formular.
+  const siblings = [];
+  const rawSiblings = Array.isArray(body.geschwister) ? body.geschwister.slice(0, MAX_SIBLINGS) : [];
+  rawSiblings.forEach((s, i) => {
+    const name = oneLine(clean(s?.name, 100));
+    const gebRaw = oneLine(clean(s?.geb, 20));
+    if (!name && !gebRaw) return;
+    let geb = "";
+    if (gebRaw) {
+      geb = parseGermanDate(gebRaw, siblingBirthYearRange()) || "";
+      if (!geb) missing.push(`geschwister_${i + 1}`);
+    }
+    siblings.push({ name, geb });
+  });
+
   if (body.datenschutz !== true) missing.push("datenschutz");
   if (missing.length) return json({ error: "invalid", fields: [...new Set(missing)] }, 400);
 
@@ -101,6 +117,12 @@ export async function POST(request) {
     const value = key.endsWith("_geb") ? formatDate(data[key]) : data[key];
     return `${label}:\n${value || "–"}\n`;
   });
+  const siblingText = siblings.length
+    ? siblings
+        .map((s, i) => `${i + 1}. ${s.name || "(ohne Namen)"}${s.geb ? `, geb. ${s.geb}` : ""}`)
+        .join("\n")
+    : "–";
+  lines.splice(2, 0, `Geschwisterkinder:\n${siblingText}\n`);
 
   const text = [
     "Neue Online-Anmeldung über mausegarten.de",
