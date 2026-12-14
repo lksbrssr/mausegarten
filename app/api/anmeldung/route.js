@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import { childBirthYearRange, parseGermanDate } from "../../lib/datum";
 
 // Nimmt die Online-Anmeldung entgegen und schickt sie per E-Mail an das
 // Anmelde-Postfach des Vereins. Auf der Website selbst wird nichts gespeichert.
@@ -29,7 +30,7 @@ const FIELDS = [
   ["anmerkungen", "Sonstige Anmerkungen"],
 ];
 
-const REQUIRED =["kind_name", "kind_geb", "eltern1", "email"];
+const REQUIRED = ["kind_name", "kind_geb", "eltern1", "email"];
 
 const MAX_LEN = { anmerkungen: 3000 };
 const DEFAULT_MAX = 300;
@@ -69,6 +70,11 @@ export async function POST(request) {
   }
 
   const missing = REQUIRED.filter((k) => !data[k]);
+  if (data.kind_geb) {
+    const geb = parseGermanDate(data.kind_geb, childBirthYearRange());
+    if (geb) data.kind_geb = geb;
+    else missing.push("kind_geb");
+  }
   if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) missing.push("email");
   if (body.datenschutz !== true) missing.push("datenschutz");
   if (missing.length) return json({ error: "invalid", fields: [...new Set(missing)] }, 400);
