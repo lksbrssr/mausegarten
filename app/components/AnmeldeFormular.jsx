@@ -1,7 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { childBirthYearRange, formatDateInput, parseGermanDate } from "../lib/datum";
+import {
+  childBirthYearRange,
+  formatDateInput,
+  parseGermanDate,
+  siblingBirthYearRange,
+} from "../lib/datum";
 
 const LABELS = {
   kind_name: "Name des Kindes",
@@ -11,6 +16,13 @@ const LABELS = {
   datenschutz: "Kenntnisnahme der Datenschutzerklärung",
 };
 const REQUIRED = ["kind_name", "kind_geb", "eltern1", "email"];
+const MAX_SIBLINGS = 6;
+
+const labelFor = (key) => {
+  const m = /^geschwister_(\d+)$/.exec(key);
+  if (m) return `Geburtsdatum Geschwisterkind ${m[1]} (TT.MM.JJJJ)`;
+  return LABELS[key] || key;
+};
 
 const Req = () => <span aria-hidden="true"> *</span>;
 
@@ -26,6 +38,8 @@ export default function AnmeldeFormular() {
   const [status, setStatus] = useState("idle");
   const [invalid, setInvalid] = useState([]);
   const [kindGeb, setKindGeb] = useState("");
+  const [siblings, setSiblings] = useState([{ id: 0, name: "", geb: "" }]);
+  const nextSiblingId = useRef(1);
   const startedAt = useRef(0);
   const noticeRef = useRef(null);
 
@@ -36,6 +50,14 @@ export default function AnmeldeFormular() {
   useEffect(() => {
     if (invalid.length || status === "error") noticeRef.current?.focus();
   }, [invalid, status]);
+
+  const updateSibling = (id, patch) =>
+    setSiblings((list) => list.map((s) => (s.id === id ? { ...s, ...patch } : s)));
+  const addSibling = () =>
+    setSiblings((list) =>
+      list.length >= MAX_SIBLINGS ? list : [...list, { id: nextSiblingId.current++, name: "", geb: "" }]
+    );
+  const removeSibling = (id) => setSiblings((list) => list.filter((s) => s.id !== id));
 
   async function onSubmit(e) {
     e.preventDefault();
@@ -52,6 +74,13 @@ export default function AnmeldeFormular() {
       else missing.push("kind_geb");
     }
     if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) missing.push("email");
+    data.geschwister = siblings.map((s, i) => {
+      const geb = s.geb.trim();
+      if (!geb) return { name: s.name.trim(), geb: "" };
+      const parsed = parseGermanDate(geb, siblingBirthYearRange());
+      if (!parsed) missing.push(`geschwister_${i + 1}`);
+      return { name: s.name.trim(), geb: parsed || geb };
+    });
     if (!data.datenschutz) missing.push("datenschutz");
     if (missing.length) {
       setInvalid([...new Set(missing)]);
@@ -99,7 +128,7 @@ export default function AnmeldeFormular() {
       {invalid.length > 0 && (
         <div className="callout sand" role="alert" tabIndex={-1} ref={noticeRef}>
           <strong>Bitte noch ergänzen:</strong>{" "}
-          {invalid.map((k) => LABELS[k] || k).join(", ")}
+          {invalid.map(labelFor).join(", ")}
         </div>
       )}
       {status === "error" && (
@@ -141,16 +170,53 @@ export default function AnmeldeFormular() {
             />
           </label>
         </div>
-        <div className="form-row">
-          <label>
-            Geschwisterkind/er
-            <input type="text" name="geschwister" />
-          </label>
-          <label>
-            Geburtsdatum Geschwister
-            <input type="text" name="geschwister_geb" placeholder="TT.MM.JJJJ" />
-          </label>
-        </div>
+        {siblings.map((s, i) => {
+          const many = siblings.length > 1;
+          const n = i + 1;
+          return (
+            <div className="sibling" key={s.id}>
+              {many && (
+                <div className="sibling-head">
+                  <span>Geschwisterkind {n}</span>
+                  <button type="button" className="link-btn" onClick={() => removeSibling(s.id)}>
+                    Entfernen
+                  </button>
+                </div>
+              )}
+              <div className="form-row">
+                <label>
+                  {many ? "Name" : "Geschwisterkind (falls vorhanden)"}
+                  <input
+                    type="text"
+                    autoComplete="off"
+                    aria-label={`Name Geschwisterkind ${n}`}
+                    value={s.name}
+                    onChange={(e) => updateSibling(s.id, { name: e.target.value })}
+                  />
+                </label>
+                <label>
+                  {many ? "Geburtsdatum" : "Geburtsdatum Geschwisterkind"}
+                  <input
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="off"
+                    placeholder="TT.MM.JJJJ"
+                    maxLength={10}
+                    aria-label={`Geburtsdatum Geschwisterkind ${n}`}
+                    value={s.geb}
+                    onChange={(e) => updateSibling(s.id, { geb: formatDateInput(e.target.value, s.geb) })}
+                    aria-invalid={isInvalid(`geschwister_${n}`)}
+                  />
+                </label>
+              </div>
+            </div>
+          );
+        })}
+        {siblings.length < MAX_SIBLINGS && (
+          <button type="button" className="link-btn" onClick={addSibling}>
+            + Weiteres Geschwisterkind
+          </button>
+        )}
       </fieldset>
 
       <fieldset>
