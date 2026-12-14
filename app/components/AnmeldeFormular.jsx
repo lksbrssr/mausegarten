@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { childBirthYearRange, formatDateInput, parseGermanDate } from "../lib/datum";
 
 const LABELS = {
   kind_name: "Name des Kindes",
-  kind_geb: "Geburtsdatum des Kindes",
+  kind_geb: "Geburtsdatum des Kindes (TT.MM.JJJJ)",
   eltern1: "Name Elternteil 1",
   email: "E-Mail (gültige Adresse)",
   datenschutz: "Kenntnisnahme der Datenschutzerklärung",
@@ -24,6 +25,7 @@ export default function AnmeldeFormular() {
   // idle | sending | sent | error
   const [status, setStatus] = useState("idle");
   const [invalid, setInvalid] = useState([]);
+  const [kindGeb, setKindGeb] = useState("");
   const startedAt = useRef(0);
   const noticeRef = useRef(null);
 
@@ -44,6 +46,11 @@ export default function AnmeldeFormular() {
     data.t = startedAt.current;
 
     const missing = REQUIRED.filter((k) => !String(data[k] || "").trim());
+    if (data.kind_geb) {
+      const geb = parseGermanDate(data.kind_geb, childBirthYearRange());
+      if (geb) data.kind_geb = geb;
+      else missing.push("kind_geb");
+    }
     if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) missing.push("email");
     if (!data.datenschutz) missing.push("datenschutz");
     if (missing.length) {
@@ -120,7 +127,18 @@ export default function AnmeldeFormular() {
           </label>
           <label>
             <span>Geburtsdatum<Req /></span>
-            <input type="date" name="kind_geb" required aria-invalid={isInvalid("kind_geb")} />
+            <input
+              type="text"
+              name="kind_geb"
+              inputMode="numeric"
+              autoComplete="off"
+              placeholder="TT.MM.JJJJ"
+              maxLength={10}
+              value={kindGeb}
+              onChange={(e) => setKindGeb(formatDateInput(e.target.value, kindGeb))}
+              required
+              aria-invalid={isInvalid("kind_geb")}
+            />
           </label>
         </div>
         <div className="form-row">
