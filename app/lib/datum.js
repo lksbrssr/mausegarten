@@ -60,3 +60,9 @@ export function childBirthYearRange(now = new Date()) {
   const y = now.getFullYear();
   return { minYear: y - 10, maxYear: y + 1 };
 }
+
+// Geschwister können deutlich älter sein als das angemeldete Kind.
+export function siblingBirthYearRange(now = new Date()) {
+  const y = now.getFullYear();
+  return { minYear: y - 30, maxYear: y + 1 };
+}

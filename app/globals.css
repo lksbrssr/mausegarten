@@ -538,6 +538,26 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
 }
 .form [aria-invalid="true"] { border-color: #b4472f; background: #fff6f3; }
 .form button[disabled] { opacity: 0.6; cursor: progress; transform: none; }
+.form .sibling + .sibling { border-top: 1px dashed var(--line); padding-top: 12px; }
+.form .sibling-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+.form .link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--teal-dark);
+  text-decoration: underline;
+  cursor: pointer;
+}
 .form .form-check {
   flex-direction: row;
   align-items: flex-start;
