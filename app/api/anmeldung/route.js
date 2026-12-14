@@ -3,9 +3,9 @@ import nodemailer from "nodemailer";
 // Nimmt die Online-Anmeldung entgegen und schickt sie per E-Mail an das
 // Anmelde-Postfach des Vereins. Auf der Website selbst wird nichts gespeichert.
 //
-// Konfiguration (Vercel → Settings → Environment Variables):
-//   SMTP_USER      Absender-Konto, z.B. webmaster@mausegarten.de (Pflicht)
-//   SMTP_PASS      App-Passwort dieses Kontos (Pflicht)
+// Konfiguration (Netlify → Site configuration → Environment variables):
+//   SMTP_PASS      App-Passwort des Absender-Kontos (Pflicht)
+//   SMTP_USER      Absender-Konto, Standard: website@mausegarten.de
 //   SMTP_HOST      Standard: smtp.gmail.com (Google Workspace)
 //   SMTP_PORT      Standard: 465
 //   ANMELDUNG_TO   Empfänger, Standard: anmeldung@mausegarten.de
@@ -73,9 +73,10 @@ export async function POST(request) {
   if (body.datenschutz !== true) missing.push("datenschutz");
   if (missing.length) return json({ error: "invalid", fields: [...new Set(missing)] }, 400);
 
-  const { SMTP_USER, SMTP_PASS } = process.env;
-  if (!SMTP_USER || !SMTP_PASS) {
-    console.error("[anmeldung] SMTP_USER/SMTP_PASS fehlen – Formular nicht verbunden");
+  const SMTP_USER = process.env.SMTP_USER || "website@mausegarten.de";
+  const SMTP_PASS = process.env.SMTP_PASS;
+  if (!SMTP_PASS) {
+    console.error("[anmeldung] SMTP_PASS fehlt – Formular nicht verbunden");
     return json({ error: "not_configured" }, 503);
   }
 

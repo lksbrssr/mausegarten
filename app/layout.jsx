@@ -1,9 +1,10 @@
 import "./globals.css";
+import { SITE_URL } from "./site";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 
 export const metadata = {
-  metadataBase: new URL("https://mausegarten.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Elterninitiative Mausegarten e.V. — Kinderkrippe in München-Au",
     template: "%s · Mausegarten e.V.",

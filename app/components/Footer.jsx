@@ -40,8 +40,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        © {new Date().getFullYear()} Elterninitiative Mausegarten e.V. · Testversion —
-        Neuaufbau der Website
+        © {new Date().getFullYear()} Elterninitiative Mausegarten e.V.
       </div>
     </footer>
   );
