@@ -11,233 +11,143 @@ export default function Datenschutz() {
       </section>
 
       <div className="prose" style={{ marginBottom: 60 }}>
-        <h2>1. Datenschutz auf einen Blick</h2>
-        <p><strong>Allgemeine Hinweise</strong></p>
         <p>
-          Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit
-          Ihren personenbezogenen Daten passiert, wenn Sie unsere Website besuchen.
-          Personenbezogene Daten sind alle Daten, mit denen Sie persönlich
-          identifiziert werden können. Ausführliche Informationen zum Thema
-          Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten
-          Datenschutzerklärung.
-        </p>
-        <p>Datenerfassung auf unserer Website</p>
-        <p><strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong></p>
-        <p>
-          Die Datenverarbeitung auf dieser Website erfolgt durch den
-          Websitebetreiber. Dessen Kontaktdaten können Sie dem Impressum dieser
-          Website entnehmen.
-        </p>
-        <p><strong>Wie erfassen wir Ihre Daten?</strong></p>
-        <p>
-          Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese
-          mitteilen. Hierbei kann es sich z.B. um Daten handeln, die Sie in ein
-          Kontaktformular eingeben.
-        </p>
-        <p>
-          Andere Daten werden automatisch beim Besuch der Website durch unsere
-          IT-Systeme erfasst. Das sind vor allem technische Daten (z.B.
-          Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die
-          Erfassung dieser Daten erfolgt automatisch, sobald Sie unsere Website
-          betreten.
-        </p>
-        <p><strong>Wofür nutzen wir Ihre Daten?</strong></p>
-        <p>
-          Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der
-          Website zu gewährleisten. Andere Daten können zur Analyse Ihres
-          Nutzerverhaltens verwendet werden.
-        </p>
-        <p><strong>Welche Rechte haben Sie bezüglich Ihrer Daten?</strong></p>
-        <p>
-          Sie haben jederzeit das Recht unentgeltlich Auskunft über Herkunft,
-          Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu
-          erhalten. Sie haben außerdem ein Recht, die Berichtigung, Sperrung oder
-          Löschung dieser Daten zu verlangen. Hierzu sowie zu weiteren Fragen zum
-          Thema Datenschutz können Sie sich jederzeit unter der im Impressum
-          angegebenen Adresse an uns wenden. Des Weiteren steht Ihnen ein
-          Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
-        </p>
-        <p>Analyse-Tools und Tools von Drittanbietern</p>
-        <p>
-          Beim Besuch unserer Website kann Ihr Surf-Verhalten statistisch
-          ausgewertet werden. Das geschieht vor allem mit Cookies und mit
-          sogenannten Analyseprogrammen. Die Analyse Ihres Surf-Verhaltens erfolgt
-          in der Regel anonym; das Surf-Verhalten kann nicht zu Ihnen
-          zurückverfolgt werden. Sie können dieser Analyse widersprechen oder sie
-          durch die Nichtbenutzung bestimmter Tools verhindern. Detaillierte
-          Informationen dazu finden Sie in der folgenden Datenschutzerklärung.
-        </p>
-        <p>
-          Sie können dieser Analyse widersprechen. Über die
-          Widerspruchsmöglichkeiten werden wir Sie in dieser Datenschutzerklärung
-          informieren.
+          Mit dieser Datenschutzerklärung informieren wir Sie darüber, welche
+          personenbezogenen Daten wir beim Besuch dieser Website und bei der
+          Kontaktaufnahme mit uns verarbeiten, wofür wir sie nutzen und welche
+          Rechte Sie haben.
         </p>
 
-        <h2>2. Allgemeine Hinweise und Pflichtinformationen</h2>
-        <p><strong>Datenschutz</strong></p>
-        <p>
-          Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten
-          sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und
-          entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser
-          Datenschutzerklärung.
-        </p>
-        <p>
-          Wenn Sie diese Website benutzen, werden verschiedene personenbezogene
-          Daten erhoben. Personenbezogene Daten sind Daten, mit denen Sie
-          persönlich identifiziert werden können. Die vorliegende
-          Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir
-          sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.
-        </p>
-        <p>
-          Wir weisen darauf hin, dass die Datenübertragung im Internet (z.B. bei
-          der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein
-          lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht
-          möglich.
-        </p>
-        <p><strong>Hinweis zur verantwortlichen Stelle</strong></p>
-        <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
+        <h2>1. Verantwortliche Stelle</h2>
         <p>
           Elterninitiative Mausegarten e.V.<br />
           Albanistraße 12<br />
-          81541 München
+          81541 München<br />
+          E-Mail: <a href="mailto:kontakt@mausegarten.de">kontakt@mausegarten.de</a>
         </p>
         <p>
-          www.mausegarten.de<br />
-          kontakt(at)mausegarten.de
-        </p>
-        <p>
-          Verantwortliche Stelle ist die natürliche oder juristische Person, die
-          allein oder gemeinsam mit anderen über die Zwecke und Mittel der
-          Verarbeitung von personenbezogenen Daten (z.B. Namen, E-Mail-Adressen o.
-          Ä.) entscheidet.
-        </p>
-        <p><strong>Widerruf Ihrer Einwilligung zur Datenverarbeitung</strong></p>
-        <p>
-          Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen
-          Einwilligung möglich. Sie können eine bereits erteilte Einwilligung
-          jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an
-          uns. Die Rechtmäßigkeit der bis zum Widerruf erfolgten
-          Datenverarbeitung bleibt vom Widerruf unberührt.
-        </p>
-        <p><strong>Beschwerderecht bei der zuständigen Aufsichtsbehörde</strong></p>
-        <p>
-          Im Falle datenschutzrechtlicher Verstöße steht dem Betroffenen ein
-          Beschwerderecht bei der zuständigen Aufsichtsbehörde zu. Zuständige
-          Aufsichtsbehörde in datenschutzrechtlichen Fragen ist der
-          Landesdatenschutzbeauftragte des Bundeslandes, in dem unser Unternehmen
-          seinen Sitz hat. Eine Liste der Datenschutzbeauftragten sowie deren
-          Kontaktdaten können folgendem Link entnommen werden:
-          https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html
-        </p>
-        <p><strong>Recht auf Datenübertragbarkeit</strong></p>
-        <p>
-          Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung
-          oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder
-          an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen
-          zu lassen. Sofern Sie die direkte Übertragung der Daten an einen anderen
-          Verantwortlichen verlangen, erfolgt dies nur, soweit es technisch machbar
-          ist.
-        </p>
-        <p><strong>SSL- bzw. TLS-Verschlüsselung</strong></p>
-        <p>
-          Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung
-          vertraulicher Inhalte, wie zum Beispiel Bestellungen oder Anfragen, die
-          Sie an uns als Seitenbetreiber senden, eine SSL-bzw. TLS-Verschlüsselung.
-          Eine verschlüsselte Verbindung erkennen Sie daran, dass die Adresszeile
-          des Browsers von “http://” auf “https://” wechselt und an dem
-          Schloss-Symbol in Ihrer Browserzeile.
-        </p>
-        <p>
-          Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist, können die Daten,
-          die Sie an uns übermitteln, nicht von Dritten mitgelesen werden.
-        </p>
-        <p><strong>Auskunft, Sperrung, Löschung</strong></p>
-        <p>
-          Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das
-          Recht auf unentgeltliche Auskunft über Ihre gespeicherten
-          personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der
-          Datenverarbeitung und ggf. ein Recht auf Berichtigung, Sperrung oder
-          Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema
-          personenbezogene Daten können Sie sich jederzeit unter der im Impressum
-          angegebenen Adresse an uns wenden.
+          Der Verein wird durch seinen Vorstand vertreten (siehe{" "}
+          <a href="/impressum">Impressum</a>).
         </p>
 
-        <h2>3. Datenerfassung auf unserer Website</h2>
-        <p><strong>Cookies</strong></p>
+        <h2>2. Hosting und Server-Logdateien</h2>
         <p>
-          Die Internetseiten verwenden teilweise so genannte Cookies. Cookies
-          richten auf Ihrem Rechner keinen Schaden an und enthalten keine Viren.
-          Cookies dienen dazu, unser Angebot nutzerfreundlicher, effektiver und
-          sicherer zu machen. Cookies sind kleine Textdateien, die auf Ihrem
-          Rechner abgelegt werden und die Ihr Browser speichert.
-        </p>
-        <p>
-          Die meisten der von uns verwendeten Cookies sind so genannte
-          “Session-Cookies”. Sie werden nach Ende Ihres Besuchs automatisch
-          gelöscht. Andere Cookies bleiben auf Ihrem Endgerät gespeichert bis Sie
-          diese löschen. Diese Cookies ermöglichen es uns, Ihren Browser beim
-          nächsten Besuch wiederzuerkennen.
-        </p>
-        <p>
-          Sie können Ihren Browser so einstellen, dass Sie über das Setzen von
-          Cookies informiert werden und Cookies nur im Einzelfall erlauben, die
-          Annahme von Cookies für bestimmte Fälle oder generell ausschließen sowie
-          das automatische Löschen der Cookies beim Schließen des Browser
-          aktivieren. Bei der Deaktivierung von Cookies kann die Funktionalität
-          dieser Website eingeschränkt sein.
-        </p>
-        <p>
-          Cookies, die zur Durchführung des elektronischen Kommunikationsvorgangs
-          oder zur Bereitstellung bestimmter, von Ihnen erwünschter Funktionen
-          (z.B. Warenkorbfunktion) erforderlich sind, werden auf Grundlage von Art.
-          6 Abs. 1 lit. f DSGVO gespeichert. Der Websitebetreiber hat ein
-          berechtigtes Interesse an der Speicherung von Cookies zur technisch
-          fehlerfreien und optimierten Bereitstellung seiner Dienste. Soweit andere
-          Cookies (z.B. Cookies zur Analyse Ihres Surfverhaltens) gespeichert
-          werden, werden diese in dieser Datenschutzerklärung gesondert behandelt.
-        </p>
-        <p><strong>Server-Log-Dateien</strong></p>
-        <p>
-          Der Provider der Seiten erhebt und speichert automatisch Informationen in
-          so genannten Server-Log-Dateien, die Ihr Browser automatisch an uns
-          übermittelt. Dies sind:
+          Diese Website wird bei der Netlify, Inc. (USA) gehostet. Bei jedem
+          Aufruf der Website übermittelt Ihr Browser technisch notwendige Daten,
+          die Netlify verarbeitet, um die Seiten auszuliefern und vor Missbrauch
+          zu schützen:
         </p>
         <ul>
-          <li>Browsertyp und Browserversion</li>
-          <li>verwendetes Betriebssystem</li>
-          <li>Referrer URL</li>
-          <li>Hostname des zugreifenden Rechners</li>
-          <li>Uhrzeit der Serveranfrage</li>
           <li>IP-Adresse</li>
+          <li>Datum und Uhrzeit des Aufrufs</li>
+          <li>aufgerufene Seite und Referrer-URL</li>
+          <li>Browsertyp, Browserversion und Betriebssystem</li>
         </ul>
-        <p>Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen.</p>
         <p>
-          Grundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. b DSGVO, der
-          die Verarbeitung von Daten zur Erfüllung eines Vertrags oder
-          vorvertraglicher Maßnahmen gestattet.
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes
+          Interesse liegt in der sicheren und zuverlässigen Bereitstellung der
+          Website. Eine Zusammenführung dieser Daten mit anderen Datenquellen
+          findet nicht statt. Die Verarbeitung kann auch in den USA erfolgen.
+          Weitere Informationen finden Sie in der{" "}
+          <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener noreferrer">
+            Datenschutzerklärung von Netlify
+          </a>
+          .
         </p>
-        <p><strong>Kontaktformular</strong></p>
+
+        <h2>3. Keine Cookies, keine Analyse-Werkzeuge</h2>
         <p>
-          Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre
-          Angaben aus dem Anfrageformular inklusive der von Ihnen dort angegebenen
-          Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von
-          Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne
-          Ihre Einwilligung weiter.
+          Diese Website setzt keine Cookies und verwendet keine Analyse- oder
+          Tracking-Werkzeuge. Bilder und Dokumente werden ausschließlich von
+          dieser Website geladen. Inhalte anderer Anbieter, etwa Karten, Videos
+          oder Schriftarten, sind nicht eingebunden.
+        </p>
+
+        <h2>4. Kontakt per E-Mail</h2>
+        <p>
+          Wenn Sie uns per E-Mail schreiben, verarbeiten wir Ihre Angaben, um
+          Ihre Anfrage zu beantworten. Unsere E-Mail-Postfächer werden von Google
+          (Google Workspace) bereitgestellt.
         </p>
         <p>
-          Die Verarbeitung der in das Kontaktformular eingegebenen Daten erfolgt
-          somit ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit.
-          a DSGVO). Sie können diese Einwilligung jederzeit widerrufen. Dazu reicht
-          eine formlose Mitteilung per E-Mail an uns. Die Rechtmäßigkeit der bis
-          zum Widerruf erfolgten Datenverarbeitungsvorgänge bleibt vom Widerruf
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage mit
+          einem Betreuungsvertrag oder dessen Anbahnung zusammenhängt, im Übrigen
+          Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung
+          von Anfragen). Wir löschen Ihre Angaben, sobald sie für die Bearbeitung
+          nicht mehr erforderlich sind. Gesetzliche Aufbewahrungsfristen bleiben
           unberührt.
         </p>
+
+        <h2>5. Online-Anmeldeformular</h2>
         <p>
-          Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns,
-          bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung
-          widerrufen oder der Zweck für die Datenspeicherung entfällt (z.B. nach
-          abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende gesetzliche
-          Bestimmungen – insbesondere Aufbewahrungsfristen – bleiben unberührt.
+          Wenn Sie Ihr Kind über das Online-Anmeldeformular bei uns bewerben,
+          verarbeiten wir die dort eingegebenen Angaben (Name und Geburtsdatum des
+          Kindes und ggf. der Geschwister, Namen, Anschrift, Telefonnummer,
+          E-Mail-Adresse und Berufstätigkeit der Eltern, gewünschtes
+          Eintrittsdatum sowie Ihre Anmerkungen) ausschließlich zur Bearbeitung
+          Ihrer Bewerbung und zur Vergabe der Betreuungsplätze.
+        </p>
+        <p>
+          Beim Absenden werden die Angaben verschlüsselt an den Server dieser
+          Website (Netlify, siehe Abschnitt 2) übertragen und von dort per E-Mail
+          an das Anmelde-Postfach des Vereins bei Google Workspace weitergeleitet.
+          Auf der Website selbst werden die Formulardaten nicht gespeichert.
+        </p>
+        <p>
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Durchführung
+          vorvertraglicher Maßnahmen auf Ihre Anfrage). Kommt kein
+          Betreuungsvertrag zustande, löschen wir Ihre Angaben nach Abschluss des
+          Vergabeverfahrens, sofern Sie nicht wünschen, dass wir Ihre Bewerbung
+          für später frei werdende Plätze berücksichtigen. Kommt ein
+          Betreuungsvertrag zustande, werden die Angaben Teil der
+          Vertragsunterlagen.
+        </p>
+
+        <h2>6. Links zu anderen Websites</h2>
+        <p>
+          Unsere Seiten enthalten Links zu Angeboten anderer Anbieter, zum
+          Beispiel zu OpenStreetMap, zur Landeshauptstadt München und im
+          Mitglieder-Bereich zu Dokumenten bei Google Docs und Google Drive. Erst
+          wenn Sie einen solchen Link anklicken, werden Daten an den jeweiligen
+          Anbieter übertragen. Für dessen Angebot gelten seine eigenen
+          Datenschutzbestimmungen.
+        </p>
+
+        <h2>7. Ihre Rechte</h2>
+        <p>Sie haben jederzeit das Recht auf</p>
+        <ul>
+          <li>Auskunft über die zu Ihrer Person gespeicherten Daten (Art. 15 DSGVO),</li>
+          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO),</li>
+          <li>Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO),</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO),</li>
+          <li>
+            Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1
+            lit. f DSGVO (Art. 21 DSGVO).
+          </li>
+        </ul>
+        <p>
+          Wenden Sie sich dazu formlos an{" "}
+          <a href="mailto:kontakt@mausegarten.de">kontakt@mausegarten.de</a>.
+        </p>
+        <p>
+          Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde
+          beschweren (Art. 77 DSGVO). Für uns zuständig ist das Bayerische
+          Landesamt für Datenschutzaufsicht (BayLDA) in Ansbach,{" "}
+          <a href="https://www.lda.bayern.de" target="_blank" rel="noopener noreferrer">
+            www.lda.bayern.de
+          </a>
+          .
+        </p>
+
+        <h2>8. Verschlüsselung</h2>
+        <p>
+          Diese Website wird ausschließlich verschlüsselt (HTTPS) ausgeliefert.
+          Daten, die Sie an uns senden, etwa über das Anmeldeformular, können
+          dadurch auf dem Übertragungsweg nicht von Dritten mitgelesen werden.
+        </p>
+
+        <p style={{ color: "var(--ink-soft)", fontSize: "0.9rem", marginTop: 32 }}>
+          Stand: Dezember 2026
         </p>
       </div>
     </div>

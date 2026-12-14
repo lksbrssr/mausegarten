@@ -536,6 +536,8 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
   outline-offset: 1px;
   background: #fff;
 }
+.form [aria-invalid="true"] { border-color: #b4472f; background: #fff6f3; }
+.form button[disabled] { opacity: 0.6; cursor: progress; transform: none; }
 .form .form-check {
   flex-direction: row;
   align-items: flex-start;
