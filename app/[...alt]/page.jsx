@@ -22,6 +22,8 @@ const OLD_PAGES = {
 
 export default async function AlteAdresse({ params }) {
   const { alt } = await params;
+  // Manche Programme fragen fest /favicon.ico ab; das Icon liegt unter /icon.
+  if (alt.length === 1 && alt[0] === "favicon.ico") permanentRedirect("/icon");
   const target = OLD_PAGES[decodeURIComponent(alt[0])];
   if (target) permanentRedirect(target);
   notFound();
