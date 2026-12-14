@@ -239,6 +239,32 @@ export default function Datenschutz() {
           abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende gesetzliche
           Bestimmungen – insbesondere Aufbewahrungsfristen – bleiben unberührt.
         </p>
+        <p><strong>Online-Anmeldeformular</strong></p>
+        <p>
+          Wenn Sie Ihr Kind über das Online-Anmeldeformular bei uns bewerben,
+          verarbeiten wir die dort eingegebenen Angaben (Name und Geburtsdatum des
+          Kindes und ggf. der Geschwister, Namen, Anschrift, Telefonnummer,
+          E-Mail-Adresse und Berufstätigkeit der Eltern, gewünschtes
+          Eintrittsdatum sowie Ihre Anmerkungen) ausschließlich zur Bearbeitung
+          Ihrer Bewerbung und zur Vergabe der Betreuungsplätze.
+        </p>
+        <p>
+          Beim Absenden werden die Angaben verschlüsselt an den Server dieser
+          Website übertragen und von dort per E-Mail an das Anmelde-Postfach des
+          Vereins weitergeleitet. Die Website wird bei der Vercel Inc. (USA)
+          gehostet, unsere E-Mail-Postfächer stellt Google (Google Workspace)
+          bereit. Auf der Website selbst werden die Formulardaten nicht
+          gespeichert.
+        </p>
+        <p>
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Durchführung
+          vorvertraglicher Maßnahmen auf Ihre Anfrage). Kommt kein
+          Betreuungsvertrag zustande, löschen wir Ihre Angaben nach Abschluss des
+          Vergabeverfahrens, sofern Sie nicht wünschen, dass wir Ihre Bewerbung
+          für später frei werdende Plätze berücksichtigen. Kommt ein
+          Betreuungsvertrag zustande, werden die Angaben Teil der
+          Vertragsunterlagen.
+        </p>
       </div>
     </div>
   );
