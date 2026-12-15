@@ -485,6 +485,20 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
   border: 0;
   display: block;
 }
+.map-consent {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 24px;
+  background: var(--cream);
+}
+.map-consent strong { font-family: Georgia, serif; font-size: 1.15rem; }
+.map-consent-note { font-size: 0.85rem; color: var(--ink-soft); max-width: 44ch; line-height: 1.5; }
 
 /* ---------- Document download list ---------- */
 .doclist { list-style: none; margin: 14px 0 6px; padding: 0; display: grid; gap: 10px; }

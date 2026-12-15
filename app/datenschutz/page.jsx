@@ -62,19 +62,21 @@ export default function Datenschutz() {
           ausschließlich von dieser Website geladen.
         </p>
         <p>
-          Eine Ausnahme bildet unsere Kontaktseite: Dort binden wir eine Karte
-          des Dienstes <strong>Google Maps</strong> ein, um Ihnen unseren Standort
-          zu zeigen. Anbieter ist die Google Ireland Limited, Gordon House, Barrow
-          Street, Dublin 4, Irland. Sobald Sie die Kontaktseite aufrufen, wird die
-          Karte unmittelbar von Servern von Google geladen; dabei wird Ihre
-          IP-Adresse an Google übermittelt, und Google kann Cookies setzen. Eine
-          Datenübertragung in die USA kann dabei nicht ausgeschlossen werden. Auf
-          die weitere Verarbeitung durch Google haben wir keinen Einfluss.
+          Auf unserer Kontaktseite können Sie eine Karte des Dienstes{" "}
+          <strong>Google Maps</strong> laden, um unseren Standort zu sehen.
+          Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street,
+          Dublin 4, Irland. Die Karte wird <strong>nicht automatisch</strong>
+          geladen: Erst wenn Sie dort aktiv auf „Karte laden“ klicken, wird sie von
+          Servern von Google abgerufen. Dabei wird Ihre IP-Adresse an Google
+          übermittelt, und Google kann Cookies setzen. Eine Datenübertragung in die
+          USA kann dabei nicht ausgeschlossen werden. Auf die weitere Verarbeitung
+          durch Google haben wir keinen Einfluss.
         </p>
         <p>
-          Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
-          an der leichten Auffindbarkeit unseres Standorts). Weitere Informationen
-          finden Sie in der{" "}
+          Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die
+          Sie durch das Anklicken von „Karte laden“ erteilen und jederzeit mit
+          Wirkung für die Zukunft widerrufen können, indem Sie die Karte nicht
+          laden. Weitere Informationen finden Sie in der{" "}
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
             Datenschutzerklärung von Google
           </a>
