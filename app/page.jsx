@@ -102,7 +102,7 @@ export default function Home() {
           </div>
           <div className="panel" style={{ background: "var(--sky)", borderColor: "transparent" }}>
             <h3>Schnell bewerben</h3>
-            <p className="fine">Lust auf einen Platz ab 2027/2028?</p>
+            <p className="fine">Lust auf einen Platz im Kitajahr 2027/2028?</p>
             <Link href="/anmeldung" className="btn dark">Zur Anmeldung →</Link>
           </div>
         </aside>
