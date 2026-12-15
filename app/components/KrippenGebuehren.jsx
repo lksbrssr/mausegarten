@@ -24,10 +24,22 @@ const incomes = [
 
 const OFFERED_MAX = 3; // Mausegarten bietet max. "bis 7 Std." an
 
+// Geschwisterermäßigung nach EKI-Plus-Fördermodell (Mausegarten e.V.):
+// 1. Kind: reguläres Entgelt · 2. Kind: eine Einkommensstufe niedriger ·
+// ab 3. Kind: 0 €. Quelle: Richtlinie EKI-Plus, Zentrale Gebührenstelle München.
+const siblings = ["1. Kind", "2. Kind", "ab 3. Kind"];
+
 export default function KrippenGebuehren() {
   const [t, setT] = useState(3); // Standard: bis 7 Std.
   const [inc, setInc] = useState(3); // Standard: über 80.000 €
-  const fee = incomes[inc].fees[t];
+  const [sib, setSib] = useState(0); // 0 = 1. Kind, 1 = 2. Kind, 2 = ab 3. Kind
+
+  const baseFee = incomes[inc].fees[t];
+  // 2. Kind: eine Einkommensstufe niedriger (am unteren Ende begrenzt)
+  const secondFee = incomes[Math.max(inc - 1, 0)].fees[t];
+  const fee = sib === 2 ? 0 : sib === 1 ? secondFee : baseFee;
+  const discounted = fee !== baseFee;
+
   const pct = (t / (times.length - 1)) * 100;
   const offeredPct = (OFFERED_MAX / (times.length - 1)) * 100;
   const trackBg = `linear-gradient(to right, var(--teal) 0%, var(--teal) ${pct}%, var(--cream-deep) ${pct}%, var(--cream-deep) ${offeredPct}%, #ded7c7 ${offeredPct}%, #ded7c7 100%)`;
@@ -48,6 +60,20 @@ export default function KrippenGebuehren() {
         ))}
       </div>
 
+      <div className="mono" style={{ marginTop: 18, marginBottom: 8 }}>Geschwisterermäßigung</div>
+      <div className="seg">
+        {siblings.map((label, idx) => (
+          <button
+            key={label}
+            type="button"
+            className={idx === sib ? "active" : ""}
+            onClick={() => setSib(idx)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       <div className="fee-slider-head" style={{ marginTop: 22 }}>
         <div>
           <div className="mono">Buchungszeit pro Tag</div>
@@ -55,6 +81,11 @@ export default function KrippenGebuehren() {
         </div>
         <div className="fee-slider-amount">
           <span className="fee-slider-big">{fee} €</span>
+          {discounted && (
+            <span className="fee-slider-strike">
+              statt <s>{baseFee} €</s>
+            </span>
+          )}
           <span className="mono">Beitrag pro Monat</span>
         </div>
       </div>
@@ -79,9 +110,12 @@ export default function KrippenGebuehren() {
         Die Besuchsgebühr ist von der Stadt München festgelegt und richtet sich
         nach <strong>Haushaltseinkommen und Buchungszeit</strong>. Hinzu kommen
         monatlich <strong>95 € Essensgeld</strong> und{" "}
-        <strong>10 € Vereinsbeitrag</strong>. Mit München-Pass, bei Bezug von
-        Sozialleistungen oder als Geschwisterkind kann sich der Beitrag weiter
-        reduzieren – teils auf 0 €. Beim Mausegarten sind Buchungszeiten von{" "}
+        <strong>10 € Vereinsbeitrag</strong>. Für Familien mit mehreren Kindern
+        gilt die <strong>Geschwisterermäßigung</strong> (auf Antrag): Für das
+        2. Kind sinkt der Beitrag um eine Einkommensstufe, ab dem 3. Kind entfällt
+        die Besuchsgebühr (0 €). Mit München-Pass oder bei Bezug von
+        Sozialleistungen kann sich der Beitrag weiter reduzieren. Beim Mausegarten
+        sind Buchungszeiten von{" "}
         <strong>4–7 Std. pro Tag</strong> möglich – längere Zeiten (ausgegraut)
         bieten wir nicht an.
       </p>

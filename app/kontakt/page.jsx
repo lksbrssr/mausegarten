@@ -36,14 +36,23 @@ export default function Kontakt() {
             Inmitten der wunderschönen Au, in direkter Nachbarschaft zu den
             Isarauen und mit dem MVV gut und schnell zu erreichen.
           </p>
+          <div className="map-embed">
+            <iframe
+              title="Karte: Mausegarten e.V., Albanistraße 12, 81541 München"
+              src="https://maps.google.com/maps?q=Albanistra%C3%9Fe%2012%2C%2081541%20M%C3%BCnchen&z=16&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
           <p>
             <a
-              href="https://www.openstreetmap.org/search?query=Albanistra%C3%9Fe%2012%2C%2081541%20M%C3%BCnchen"
+              href="https://www.google.com/maps/search/?api=1&query=Albanistra%C3%9Fe%2012%2C%2081541%20M%C3%BCnchen"
               target="_blank"
               rel="noopener noreferrer"
               className="btn ghost"
             >
-              Auf der Karte ansehen →
+              In Google Maps öffnen →
             </a>
           </p>
         </div>
