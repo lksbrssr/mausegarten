@@ -55,12 +55,32 @@ export default function Datenschutz() {
           .
         </p>
 
-        <h2>3. Keine Cookies, keine Analyse-Werkzeuge</h2>
+        <h2>3. Cookies, Analyse-Werkzeuge und eingebundene Karte</h2>
         <p>
-          Diese Website setzt keine Cookies und verwendet keine Analyse- oder
-          Tracking-Werkzeuge. Bilder und Dokumente werden ausschließlich von
-          dieser Website geladen. Inhalte anderer Anbieter, etwa Karten, Videos
-          oder Schriftarten, sind nicht eingebunden.
+          Diese Website setzt selbst keine Cookies und verwendet keine Analyse-
+          oder Tracking-Werkzeuge. Bilder, Dokumente und Schriftarten werden
+          ausschließlich von dieser Website geladen.
+        </p>
+        <p>
+          Auf unserer Kontaktseite können Sie eine Karte des Dienstes{" "}
+          <strong>Google Maps</strong> laden, um unseren Standort zu sehen.
+          Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street,
+          Dublin 4, Irland. Die Karte wird <strong>nicht automatisch</strong>
+          geladen: Erst wenn Sie dort aktiv auf „Karte laden“ klicken, wird sie von
+          Servern von Google abgerufen. Dabei wird Ihre IP-Adresse an Google
+          übermittelt, und Google kann Cookies setzen. Eine Datenübertragung in die
+          USA kann dabei nicht ausgeschlossen werden. Auf die weitere Verarbeitung
+          durch Google haben wir keinen Einfluss.
+        </p>
+        <p>
+          Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die
+          Sie durch das Anklicken von „Karte laden“ erteilen und jederzeit mit
+          Wirkung für die Zukunft widerrufen können, indem Sie die Karte nicht
+          laden. Weitere Informationen finden Sie in der{" "}
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            Datenschutzerklärung von Google
+          </a>
+          .
         </p>
 
         <h2>4. Kontakt per E-Mail</h2>
@@ -106,7 +126,7 @@ export default function Datenschutz() {
         <h2>6. Links zu anderen Websites</h2>
         <p>
           Unsere Seiten enthalten Links zu Angeboten anderer Anbieter, zum
-          Beispiel zu OpenStreetMap, zur Landeshauptstadt München und im
+          Beispiel zu Google Maps, zur Landeshauptstadt München und im
           Mitglieder-Bereich zu Dokumenten bei Google Docs und Google Drive. Erst
           wenn Sie einen solchen Link anklicken, werden Daten an den jeweiligen
           Anbieter übertragen. Für dessen Angebot gelten seine eigenen
