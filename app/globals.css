@@ -422,6 +422,8 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
 .fee-slider-time { font-family: Georgia, serif; font-size: 1.5rem; line-height: 1.1; }
 .fee-slider-amount { text-align: right; display: flex; flex-direction: column; gap: 2px; }
 .fee-slider-big { font-family: Georgia, serif; font-size: 1.9rem; color: var(--teal-dark); line-height: 1; }
+.fee-slider-strike { font-size: 0.8rem; color: var(--ink-soft); }
+.fee-slider-strike s { color: #b2a888; }
 .fee-range {
   width: 100%;
   -webkit-appearance: none;
@@ -462,6 +464,26 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 10px 13px;
+}
+
+/* ---------- Map embed ---------- */
+.map-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin: 14px 0 18px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--cream-deep);
+}
+.map-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 /* ---------- Document download list ---------- */
