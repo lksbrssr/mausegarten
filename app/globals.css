@@ -403,6 +403,19 @@ table.fees td:first-child, table.fees th:first-child { text-align: left; backgro
 }
 .seg button:hover { border-color: var(--teal); color: var(--ink); }
 .seg button.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+.seg button .seg-sub {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.75;
+  margin-top: 1px;
+}
+.fee-scheme-hint {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin: 8px 2px 0;
+  line-height: 1.4;
+}
 
 /* ---------- Fee slider ---------- */
 .fee-slider {
