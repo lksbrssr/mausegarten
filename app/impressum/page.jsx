@@ -33,9 +33,15 @@ export default function Impressum() {
 
         <h3>Vorstand</h3>
         <p>
-          Josephine Wichmann (1. Vorstand)<br />
-          Patrick Paul (2. Vorstand)<br />
-          Stefanie Häußler (Personal-Vorstand)
+          Maximilian Hagendorff (Finanzvorstand)<br />
+          Stefanie Häußler (Personalvorständin)<br />
+          Christoph Schlör (Organisationsvorstand)
+        </p>
+
+        <h3>Registereintrag</h3>
+        <p>
+          Registergericht: Amtsgericht München<br />
+          Registernummer: VR 18979
         </p>
 
         <h3>Adresse</h3>
