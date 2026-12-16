@@ -123,7 +123,9 @@ export default function KrippenGebuehren() {
       <p className="fee-disclaimer">
         ℹ️ Diese Angaben sind eine <strong>Orientierungshilfe ohne Gewähr</strong>.
         Die tatsächliche Einstufung und Bedürftigkeitsprüfung nimmt die Stadt
-        München vor – maßgeblich sind deren Bescheide.
+        München vor – maßgeblich sind deren Bescheide. Die hier gezeigte Staffelung
+        gilt bis <strong>31. August 2027</strong>; zum{" "}
+        <strong>1. September 2027</strong> hebt die Stadt München die Gebühren an.
       </p>
     </div>
   );

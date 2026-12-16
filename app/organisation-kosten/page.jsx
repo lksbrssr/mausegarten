@@ -20,7 +20,7 @@ export default function OrgKosten() {
 
       <div className="layout">
         <div className="prose">
-          <h2>Organisation</h2>
+          <h2>Betreuung &amp; Räume</h2>
           <p>
             Um unsere Kinder kümmern sich im Regelfall drei Erzieherinnen, eine
             Aushilfe und manchmal ein:e Praktikant:in. Unsere Räumlichkeiten bestehen
@@ -40,6 +40,17 @@ export default function OrgKosten() {
           </p>
 
           <h2>Kosten</h2>
+          <p style={{ fontSize: "0.9rem", color: "var(--ink-soft)", marginTop: "-0.25rem" }}>
+            Die hier genannten Beträge sind der <strong>aktuelle Stand</strong>
+            {" "}(gültig bis 31. August 2027). Die Stadt München hat zum{" "}
+            <strong>1. September 2027</strong> neue, höhere Gebühren beschlossen,
+            die auch für Eltern-Kind-Initiativen im EKI-Plus-Modell gelten. Die
+            Buchungspreise sind also nicht dauerhaft festgeschrieben – die jeweils
+            aktuelle Staffelung findet Ihr bei der{" "}
+            <a href="https://stadt.muenchen.de/infos/kita-gebuehren-muenchen.html" target="_blank" rel="noopener noreferrer">
+              Stadt München
+            </a>.
+          </p>
           <div className="costgrid">
             <div className="box"><div className="big">bis zu 196 €</div><div className="lbl">Besuchsgebühr pro Monat*</div></div>
             <div className="box"><div className="big">95 €</div><div className="lbl">Monatl. Essensgeld</div></div>
